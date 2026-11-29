@@ -7,6 +7,7 @@ A responsive, static portfolio documenting practical projects, learning and deve
 ## Live portfolio
 - Cloudflare Worker: https://phillip-portfolio.adeleyephillip0001.workers.dev
 - GitHub repository: https://github.com/adeleyephillip0001-afk/phillip-portfolio
+- [Professional CV (print / save as PDF)](cv.html)
 
 ## Project register
 1. **PHIL GBNL AI** — Telegram-based transportation information management and retrieval, Supabase integration, controlled data changes and document processing.
@@ -32,6 +33,7 @@ A responsive, static portfolio documenting practical projects, learning and deve
 - `styles.css` — Responsive visual design
 - `script.js` — Mobile navigation and project filters
 - `case-studies/` — Individual project case studies
+- `cv.html` — Print-ready professional CV page
 
 ## Run locally
 Open `index.html` in a modern browser. No package installation or build command is required.
