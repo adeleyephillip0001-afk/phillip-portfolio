@@ -19,8 +19,6 @@ A responsive, static portfolio documenting practical projects, learning and deve
 8. **PHILTECH Telegram Cyber Bot** — Separate repository retained in the project register; currently no source files available.
 9. **Personal-Code** — Private code archive retained for future review.
 
-Brightsat Delta Order Automation was intentionally removed from this portfolio at the user's request. Its separate repository was not deleted.
-
 ## Case studies
 - [PHIL GBNL AI](case-studies/phil-gbnl-ai.html)
 - [BlackGEM FARMS](case-studies/blackgem-farms.html)
